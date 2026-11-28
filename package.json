@@ -35,5 +35,8 @@
     "chromecast",
     "castv2",
     "home"
-  ]
+  ],
+  "overrides": {
+    "protobufjs": "6.11.6"
+  }
 }
